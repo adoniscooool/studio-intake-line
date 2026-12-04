@@ -1,0 +1,14 @@
+{
+  "name": "studio-intake-line",
+  "version": "1.0.0",
+  "description": "A local-first voice intake desk for production studios",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "simulate": "node --env-file-if-exists=.env server/simulate.js",
+    "test": "node --test"
+  },
+  "dependencies": { "ws": "^8.18.3" }
+}

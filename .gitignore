@@ -1,0 +1,10 @@
+.env
+node_modules/
+.npm-cache/
+data/
+.test-data-*/
+build.log
+.DS_Store
+
+.qa/
+demo-data/

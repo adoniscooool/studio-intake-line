@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Studio Intake Line",
+  "version": "1.0.0",
+  "description": "Open your local Studio Lead Inbox in the Chrome side panel.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel"],
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Open Studio Lead Inbox" },
+  "background": { "service_worker": "worker.js" }
+}

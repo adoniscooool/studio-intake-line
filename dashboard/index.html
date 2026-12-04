@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Studio Lead Inbox</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a href="/">STUDIO INTAKE LINE</a>
+    <nav aria-label="Desk views">
+      <button type="button" data-view="inbox" aria-current="page">Inbox</button>
+      <button type="button" data-view="rules">Rules</button>
+    </nav>
+  </header>
+  <main>
+    <section id="inbox">
+      <div class="intro">
+        <h1>Lead inbox<span>.</span></h1>
+        <p id="count">Loading inquiries…</p>
+      </div>
+      <div class="toolbar">
+        <label class="search">Search <input type="search" id="search" placeholder="Type, location, or contact"></label>
+        <button id="refresh" type="button">Refresh</button>
+        <button id="csv" type="button" disabled>CSV ↓</button>
+        <button id="markdown" type="button" disabled>Markdown ↓</button>
+      </div>
+      <div id="leads"></div>
+    </section>
+    <section id="rules" hidden>
+      <div class="intro"><h1>Studio rules<span>.</span></h1><p>Applied to new calls.</p></div>
+      <form id="rules-form">
+        <fieldset><legend>Accepted shoot types</legend><div id="shoot-types"></div></fieldset>
+        <label class="minimum">Minimum budget band (USD) <select id="minimum"></select></label>
+        <button class="solid" type="submit" disabled>Save rules</button>
+      </form>
+    </section>
+    <p role="status" id="status"></p>
+  </main>
+  <footer><span>STUDIO INTAKE LINE / 1.0</span><span id="retention"></span></footer>
+</body>
+</html>
